@@ -1,0 +1,57 @@
+id,text,emotion,confidence,created_at
+1,i feel happy today,Happy,80.0,2025-11-04 21:31:50
+2,i am very stress today,Neutral,20.0,2025-11-04 21:32:55
+3,i feel lonly,Neutral,0.0,2025-11-04 21:34:01
+4,i feel sleeply,Neutral,0.0,2025-11-04 21:35:47
+5,i feel emotions today,Neutral,0.0,2025-11-04 21:36:46
+6,today was an amazing day,Happy,60.0,2025-11-04 21:46:17
+7,"nothing special happened ,just a regular day",Neutral,17.86,2025-11-04 21:53:41
+8,i happy today,Happy,80.0,2025-11-06 20:48:22
+9,i feel happy today,Happy,80.0,2025-11-17 13:12:28
+10,i feel sad today,Sad,50.0,2025-11-17 13:13:01
+11,i feel angry today,Sad,50.0,2025-11-17 13:14:35
+12,i feel sad today,Sad,50.0,2025-11-17 13:45:33
+13,i am sad today,Sad,50.0,2025-11-17 13:47:33
+14,i feel lonely today,Neutral,10.0,2025-11-17 13:49:06
+15,i feel happy today,Happy,80.0,2025-11-17 14:01:12
+16,i feel sad today,Sad,50.0,2025-11-17 19:24:06
+17,i feel happy today,Happy,80.0,2025-11-17 19:26:43
+18,i feel angry today,Sad,50.0,2025-11-17 19:28:46
+19,i feel upset today,Neutral,0.0,2025-11-17 19:29:54
+20,i feel lonely today,Neutral,10.0,2025-11-17 19:47:01
+21,i feel happy today,Happy,80.0,2025-11-17 20:21:56
+22,i feel upset today,Neutral,0.0,2025-11-17 20:38:03
+23,i feel happy today,Happy,80.0,2025-11-18 12:12:14
+24,,Neutral,0.0,2025-11-18 12:12:17
+25,i feel sad today,Sad,50.0,2025-11-18 12:30:17
+26,i feel angry today,Sad,50.0,2025-11-18 12:37:08
+27,i feel happy today,Happy,80.0,2025-11-18 13:14:21
+28,i feel happy today,Happy,80.0,2025-11-18 13:35:16
+29,i feel happy today,Happy,80.0,2025-11-18 13:51:39
+30,i feel sad today,Sad,50.0,2025-11-18 14:00:21
+31,i feel happy today,Happy,80.0,2025-11-18 14:16:37
+32,i feel relexed today,Neutral,0.0,2025-11-18 14:21:01
+33,i feel happy today,Happy,80.0,2025-11-18 14:22:47
+34,i feel happy today,Happy,80.0,2025-11-18 14:50:32
+35,i feel happy today,Happy,80.0,2025-11-18 15:03:48
+36,i feel happy today,Happy,80.0,2025-11-18 15:17:31
+37,,Neutral,0.0,2025-11-18 15:17:45
+38,"i feel happy today
+",Happy,80.0,2025-11-18 15:47:57
+39,i feel sad today,Sad,50.0,2025-11-18 15:55:12
+40,i feel happy today,Happy,80.0,2025-11-18 16:07:36
+41,"i feel happy today
+",Happy,80.0,2025-11-18 19:53:14
+42,i feel sad today,Sad,50.0,2025-11-18 19:53:42
+43,i feel happy today,Happy,80.0,2025-11-18 21:24:39
+44,i feel happy today,Happy,80.0,2025-11-18 21:28:04
+45,i feel happy today,Happy,80.0,2025-11-18 22:10:49
+46,i feel sad today,Sad,50.0,2025-11-18 22:13:23
+47,i feel happy today,Happy,80.0,2025-11-19 10:39:44
+48,i feel sad today,Sad,50.0,2025-11-19 12:08:20
+49,i feel happy today,Happy,80.0,2025-11-19 12:09:19
+50,i feel angry today,Sad,50.0,2025-11-19 12:10:44
+51,i feel sad today,Sad,50.0,2025-11-19 14:03:55
+52,i feel happy today,Happy,80.0,2025-11-19 14:38:01
+53,i feel relaxed today,Neutral,0.0,2025-11-19 15:01:03
+54,i feel happy today,Happy,80.0,2025-11-19 15:01:43
